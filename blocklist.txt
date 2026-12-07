@@ -1,0 +1,12 @@
+# Domeniu standard (va bloca example.com și orice subdomeniu, ex: www.example.com)
+example.com
+
+# Subdomeniu specific (va bloca ads.google.com și tracker.ads.google.com, dar NU google.com)
+ads.google.com
+
+# Domeniu scris cu majuscule și punct final (pentru testarea normalizării)
+DoubleClick.NET.
+
+# Alte domenii de reclamă/telemetrie reale pentru testare
+google-analytics.com
+facebook.com
