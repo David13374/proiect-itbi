@@ -24,7 +24,9 @@ impl Blocklist {
             }
         }
 
-        Ok(Self { domains })
+        Ok(
+            Self { domains }
+        )
     }
 
     pub fn len(&self) -> usize {

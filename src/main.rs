@@ -3,6 +3,9 @@ mod config;
 mod dns_packet;
 mod handler;
 
+#[cfg(test)]
+mod blocklist_tests;
+
 use std::net::UdpSocket;
 use std::sync::Arc;
 use std::thread;
@@ -12,7 +15,6 @@ use blocklist::Blocklist;
 use config::Config;
 use handler::handle_client_query;
 
-//TODO: Add tests
 fn main() -> std::io::Result<()> {
     let config = Config::from_args();
     let blocklist = Arc::new(Blocklist::load_from_file(&config.blocklist_path)?);
